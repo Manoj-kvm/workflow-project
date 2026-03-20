@@ -1,0 +1,40 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build Directories
+dist/
+build/
+.next/
+out/
+
+# IDE & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+error.log
+error_test.log
+error_require.log
+*.log
+
+# Workspace
+.gemini/
+.agents/
+.agent/
+_agents/
+_agent/
+brain/
+tmp/
