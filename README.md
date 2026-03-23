@@ -4,13 +4,7 @@ A high-premium, enterprise-grade workflow automation platform designed with a **
 
 ---
 ## 🎥 Demo Video
-
-<iframe 
-  src="https://drive.google.com/file/d/1-iUezEHAUrKiKbO6zaN6m1_9iXWVw3Pv/view?usp=drive_link" 
-  width="100%" 
-  height="480" 
-  allow="autoplay">
-</iframe>
+https://drive.google.com/file/d/1-iUezEHAUrKiKbO6zaN6m1_9iXWVw3Pv/view?usp=drive_link
 
 ## 🚀 Quick Start Guide
 
