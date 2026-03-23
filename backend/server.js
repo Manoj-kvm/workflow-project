@@ -12,7 +12,9 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 // Middleware
-app.use(cors());
+app.use(cors({
+  origin: 'https://workflow-project-psi.vercel.app/login'
+}));
 app.use(express.json());
 
 // Main Resource Routers
